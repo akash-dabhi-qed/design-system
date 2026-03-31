@@ -134,6 +134,11 @@ describe('Box', () => {
       expect(screen.getByRole('link', { name: 'click me!' })).toBeInTheDocument();
     });
 
+    it('should forward noValidate to the DOM when tag="form"', () => {
+      const { container } = render(<Box tag="form" noValidate />);
+      expect(container.firstChild).toHaveAttribute('novalidate');
+    });
+
     it('should not let me pass component to the styled version if the prop does not exist', () => {
       const MyBox = styled<typeof Box<'div'>>(Box)``;
 

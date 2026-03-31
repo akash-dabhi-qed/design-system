@@ -147,6 +147,23 @@ export const ResponsiveStyles = {
   name: 'responsive styles',
 } satisfies Story;
 
+export const FormNoValidate = {
+  render: () => (
+    <Box tag="form" noValidate onSubmit={(e: React.FormEvent) => e.preventDefault()} padding={4}>
+      <label htmlFor="email" style={{ display: 'block', marginBottom: 8 }}>
+        Email
+      </label>
+      <input id="email" type="email" defaultValue="user@example13good.com" style={{ marginRight: 8 }} />
+      <button type="submit">Submit</button>
+      <Typography style={{ marginTop: 8, display: 'block' }} textColor="success600">
+        Check the DOM — the &lt;form&gt; element should have a <code>novalidate</code> attribute. Safari
+        should not show native validation errors on submit.
+      </Typography>
+    </Box>
+  ),
+  name: 'form noValidate (Safari fix)',
+} satisfies Story;
+
 export const LogicalProperties = {
   render: () => (
     <Box
