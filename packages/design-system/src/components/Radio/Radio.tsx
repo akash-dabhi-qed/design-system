@@ -51,9 +51,9 @@ const Item = React.forwardRef<ItemElement, ItemProps>(({ children, id: idProp, .
 
 const RadioGroupItem = styled(RadioGroup.Item)`
   background: ${(props) => props.theme.colors.neutral0};
-  width: 2rem;
-  height: 2rem;
-  flex: 0 0 2rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 1.25rem;
   border-radius: 50%;
   border: 1px solid ${(props) => props.theme.colors.neutral300};
   position: relative;
@@ -105,8 +105,8 @@ const RadioGroupIndicator = styled(RadioGroup.Indicator)`
   &::after {
     content: '';
     display: block;
-    width: 1rem;
-    height: 1rem;
+    width: 0.625rem;
+    height: 0.625rem;
     border-radius: 50%;
     background: ${(props) => props.theme.colors.primary600};
   }

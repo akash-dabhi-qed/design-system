@@ -73,7 +73,7 @@ const LinkWrapper = styled<BaseLinkComponent>(BaseLink)<{
   pointer-events: ${({ disabled }) => (disabled ? 'none' : undefined)};
 
   svg {
-    font-size: 1rem;
+    font-size: 0.625rem;
 
     path {
       fill: ${({ disabled, $color, theme }) =>

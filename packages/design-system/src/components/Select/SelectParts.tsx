@@ -146,8 +146,8 @@ const StyledTrigger = styled<FlexComponent>(Flex)<{
         padding-block: calc(${theme.spaces[2]} - 1px);
 
         ${theme.breakpoints.medium} {
-          padding-inline-start: 0.3rem;
-          padding-block: 0.3rem;
+          padding-inline-start: 0.1875rem;
+          padding-block: 0.1875rem;
         }
       `;
     }
@@ -203,10 +203,10 @@ const SelectValue = React.forwardRef<HTMLSpanElement, ValueProps>(
 
 const ValueType = styled<TypographyComponent>(Typography)`
   flex: 1;
-  min-height: 2.4rem;
+  min-height: 1.5rem;
 
   ${({ theme }) => theme.breakpoints.medium} {
-    min-height: 2.2rem;
+    min-height: 1.375rem;
   }
 `;
 
@@ -239,7 +239,7 @@ const StyledContent = styled(Select.Content)`
   border: 1px solid ${({ theme }) => theme.colors.neutral150};
   border-radius: ${({ theme }) => theme.borderRadius};
   min-width: var(--radix-select-trigger-width);
-  max-height: 15.6rem;
+  max-height: 9.75rem;
   z-index: ${({ theme }) => theme.zIndices.popover};
 
   @media (prefers-reduced-motion: no-preference) {

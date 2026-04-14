@@ -123,7 +123,7 @@ const ScrollAreaImpl = React.forwardRef<HTMLDivElement, ScrollAreaImplProps>(
 );
 
 const PopoverScrollArea = styled(ScrollArea)`
-  height: 20rem;
+  height: 12.5rem;
 `;
 
 export { Root, Anchor, Trigger, Content, Arrow, ScrollAreaImpl as ScrollArea };

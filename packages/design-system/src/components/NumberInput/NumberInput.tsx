@@ -192,10 +192,10 @@ const ArrowButton = styled.button<{ $reverse?: boolean }>`
   align-items: center;
   transform: translateY(${({ $reverse }) => ($reverse ? `-2px` : `2px`)});
   cursor: ${({ disabled }) => (disabled ? 'not-allowed' : undefined)};
-  height: 1.1rem;
+  height: 0.6875rem;
 
   svg {
-    width: 1.2rem;
+    width: 0.75rem;
     transform: ${({ $reverse }) => ($reverse ? 'rotateX(180deg)' : undefined)};
   }
 `;

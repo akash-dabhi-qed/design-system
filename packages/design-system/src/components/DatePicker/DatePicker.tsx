@@ -1156,7 +1156,7 @@ interface HeaderCellProps extends Omit<BoxProps<'td'>, 'children'> {
 const DatePickerHeaderCell = React.forwardRef<HTMLTableCellElement, HeaderCellProps>(
   ({ children, ...props }, forwardedRef) => {
     return (
-      <Th tag="th" role="gridcell" ref={forwardedRef} {...props} height="2.4rem" width="3.2rem">
+      <Th tag="th" role="gridcell" ref={forwardedRef} {...props} height="1.5rem" width="2rem">
         <Typography variant="pi" fontWeight="bold" color="neutral800">
           {children.slice(0, 2)}
         </Typography>
@@ -1242,7 +1242,7 @@ const DatePickerCalendarCell = React.forwardRef<DatePickerCalendarCellElement, C
 
 const Cell = styled<BoxComponent<'th' | 'td'>>(Box)`
   text-align: center;
-  padding: 0.7rem;
+  padding: 0.4375rem;
   // Trick to prevent the outline from overflowing because of the general outline-offset
   outline-offset: -2px !important;
   &[aria-disabled='true'] {

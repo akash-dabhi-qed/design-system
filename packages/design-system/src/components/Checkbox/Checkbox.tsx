@@ -53,7 +53,7 @@ const CheckboxEl = React.forwardRef<CheckboxElement, CheckboxElProps>(
     return (
       <CheckboxRoot ref={composedRefs} checked={checked} onCheckedChange={setChecked} {...props}>
         <CheckboxIndicator forceMount>
-          {checked === true ? <CheckIcon width="1.6rem" fill="neutral0" /> : null}
+          {checked === true ? <CheckIcon width="1rem" fill="neutral0" /> : null}
           {checked === 'indeterminate' ? <Minus fill="neutral0" /> : null}
         </CheckboxIndicator>
       </CheckboxRoot>
@@ -63,8 +63,8 @@ const CheckboxEl = React.forwardRef<CheckboxElement, CheckboxElProps>(
 
 const CheckboxRoot = styled(BaseCheckbox.Root)`
   background: ${(props) => props.theme.colors.neutral0};
-  width: 2rem;
-  height: 2rem;
+  width: 1.25rem;
+  height: 1.25rem;
   border-radius: ${(props) => props.theme.borderRadius};
   border: 1px solid ${(props) => props.theme.colors.neutral300};
   position: relative;
@@ -73,7 +73,7 @@ const CheckboxRoot = styled(BaseCheckbox.Root)`
   justify-content: center;
   align-items: center;
   // this ensures the checkbox is always a square even in flex-containers.
-  flex: 0 0 2rem;
+  flex: 0 0 1.25rem;
 
   &[data-state='checked']:not([data-disabled]),
   &[data-state='indeterminate']:not([data-disabled]) {

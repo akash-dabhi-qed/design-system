@@ -59,9 +59,9 @@ const Switch = React.forwardRef<HTMLButtonElement, SwitchProps>(
 );
 
 const SwitchRoot = styled(RadixSwitch.Root)`
-  width: 4rem;
-  height: 2.4rem;
-  border-radius: 1.2rem;
+  width: 2.5rem;
+  height: 1.5rem;
+  border-radius: 0.75rem;
   background-color: ${({ theme }) => theme.colors.danger500};
 
   &[data-state='checked'] {
@@ -79,8 +79,8 @@ const SwitchRoot = styled(RadixSwitch.Root)`
 
 const SwitchThumb = styled(RadixSwitch.Thumb)`
   display: block;
-  height: 1.6rem;
-  width: 1.6rem;
+  height: 1rem;
+  width: 1rem;
   border-radius: 50%;
   background-color: ${({ theme }) => theme.colors.neutral0};
   transform: translateX(4px);

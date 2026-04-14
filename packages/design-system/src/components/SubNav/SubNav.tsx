@@ -4,7 +4,7 @@ import { styled } from 'styled-components';
 
 import { Box, BoxComponent, BoxProps } from '../../primitives/Box';
 
-const SUBNAV_WIDTH = `23.2rem`;
+const SUBNAV_WIDTH = `14.5rem`;
 
 interface SubNavProps extends Omit<BoxProps<'nav'>, 'tag'> {}
 

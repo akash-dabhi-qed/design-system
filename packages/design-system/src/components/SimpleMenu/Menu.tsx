@@ -46,7 +46,7 @@ type TriggerPropsWithIconButton = TriggerPropsBase & {
 type TriggerProps = TriggerPropsWithButton | TriggerPropsWithIconButton;
 
 const MenuTrigger = React.forwardRef<HTMLButtonElement, TriggerProps>(
-  ({ label, endIcon = <CaretDown width="1.2rem" height="1.2rem" aria-hidden />, tag = Button, icon, ...rest }, ref) => {
+  ({ label, endIcon = <CaretDown width="0.75rem" height="0.75rem" aria-hidden />, tag = Button, icon, ...rest }, ref) => {
     const props: ButtonProps = {
       ...rest,
       ref,
@@ -94,7 +94,7 @@ const MenuContent = React.forwardRef<HTMLDivElement, ContentProps>(
             hasRadius
             background="neutral0"
             shadow="filterShadow"
-            maxHeight="15rem"
+            maxHeight="9.375rem"
             padding={1}
             marginTop={1}
             marginBottom={1}
@@ -358,7 +358,7 @@ const MenuSubTrigger = React.forwardRef<HTMLButtonElement, SubTriggerProps>(({ d
         {...props}
       >
         <Typography>{props.children}</Typography>
-        <ChevronRight fill="neutral500" height="1.2rem" width="1.2rem" />
+        <ChevronRight fill="neutral500" height="0.75rem" width="0.75rem" />
       </SubmenuTrigger>
     </DropdownMenu.SubTrigger>
   );
@@ -389,7 +389,7 @@ const MenuSubContent = React.forwardRef<HTMLDivElement, SubContentProps>((props,
           hasRadius
           background="neutral0"
           shadow="filterShadow"
-          maxHeight="15rem"
+          maxHeight="9.375rem"
           padding={1}
           alignItems="flex-start"
           overflow="auto"

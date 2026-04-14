@@ -52,11 +52,11 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* Mobile: 2.8rem */
+          /* Mobile: 1.75rem */
           font-size: ${theme.fontSizes[6]};
 
           ${theme.breakpoints.medium} {
-            /* Tablet + Desktop: 3.2rem */
+            /* Tablet + Desktop: 2rem */
             font-size: ${theme.fontSizes[7]};
           }
         `
@@ -89,11 +89,11 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* Mobile: 2rem */
+          /* Mobile: 1.25rem */
           font-size: ${theme.fontSizes[5]};
 
           ${theme.breakpoints.medium} {
-            /* Tablet + Desktop: 1.8rem */
+            /* Tablet + Desktop: 1.125rem */
             font-size: ${theme.fontSizes[4]};
           }
         `
@@ -121,11 +121,11 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* Mobile: 1.8rem */
+          /* Mobile: 1.125rem */
           font-size: ${theme.fontSizes[4]};
 
           ${theme.breakpoints.medium} {
-            /* Tablet + Desktop: 1.6rem */
+            /* Tablet + Desktop: 1rem */
             font-size: ${theme.fontSizes[3]};
           }
         `
@@ -156,11 +156,11 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* Mobile: 1.8rem */
+          /* Mobile: 1.125rem */
           font-size: ${theme.fontSizes[4]};
 
           ${theme.breakpoints.medium} {
-            /* Tablet + Desktop: 1.6rem */
+            /* Tablet + Desktop: 1rem */
             font-size: ${theme.fontSizes[3]};
           }
         `
@@ -191,11 +191,11 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* Mobile: 1.6rem */
+          /* Mobile: 1rem */
           font-size: ${theme.fontSizes[3]};
 
           ${theme.breakpoints.medium} {
-            /* Tablet + Desktop: 1.4rem */
+            /* Tablet + Desktop: 0.875rem */
             font-size: ${theme.fontSizes[2]};
           }
         `
@@ -226,7 +226,7 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* All: 1.2rem */
+          /* All: 0.75rem */
           font-size: ${theme.fontSizes[1]};
         `
         }
@@ -237,7 +237,7 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           lineHeightStyles ||
           css`
-          /* All: 1.6rem */
+          /* All: 1rem */
           line-height: ${theme.lineHeights[3]};
         `
         }
@@ -254,7 +254,7 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* All: 1.1rem */
+          /* All: 0.6875rem */
           font-size: ${theme.fontSizes[0]};
         `
         }
@@ -265,7 +265,7 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           lineHeightStyles ||
           css`
-          /* All: 1.6rem */
+          /* All: 1rem */
           line-height: ${theme.lineHeights[5]};
         `
         }
@@ -279,11 +279,11 @@ const variant = ({ $variant = OMEGA, theme, $fontSize, $lineHeight }: VariantPro
         ${
           fontSizeStyles ||
           css`
-          /* Mobile: 1.6rem */
+          /* Mobile: 1rem */
           font-size: ${theme.fontSizes[3]};
 
           ${theme.breakpoints.medium} {
-            /* Tablet + Desktop: 1.4rem */
+            /* Tablet + Desktop: 0.875rem */
             font-size: ${theme.fontSizes[2]};
           }
         `

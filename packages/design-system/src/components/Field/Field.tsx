@@ -226,14 +226,14 @@ const InputElement = styled.input<{
   color: ${({ theme }) => theme.colors.neutral800};
   font-weight: 400;
   font-size: ${(props) => props.theme.fontSizes[3]};
-  line-height: 2.4rem;
+  line-height: 1.5rem;
   display: block;
   width: 100%;
   background: inherit;
 
   ${({ theme }) => theme.breakpoints.medium} {
     font-size: ${({ theme }) => theme.fontSizes[2]};
-    line-height: 2.2rem;
+    line-height: 1.375rem;
   }
 
   &::placeholder {
@@ -367,7 +367,7 @@ const Action = React.forwardRef<HTMLButtonElement, ActionProps>(({ label, childr
 ));
 
 const FieldActionWrapper = styled<FlexComponent<'button'>>(Flex)`
-  font-size: 1.6rem;
+  font-size: 1rem;
   padding: 0;
 `;
 

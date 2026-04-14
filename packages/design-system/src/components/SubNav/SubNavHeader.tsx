@@ -14,7 +14,7 @@ import { IconButton } from '../IconButton';
 import { Searchbar, SearchbarProps, SearchForm } from '../Searchbar';
 
 const CustomDivider = styled(Divider)`
-  width: 2.4rem;
+  width: 1.5rem;
   background-color: ${({ theme }) => theme.colors.neutral200};
 `;
 

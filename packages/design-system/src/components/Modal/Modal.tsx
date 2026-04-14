@@ -63,7 +63,7 @@ const Overlay = styled(Dialog.Overlay)`
 `;
 
 const ContentImpl = styled(Dialog.Content)`
-  max-width: 83rem;
+  max-width: 51.875rem;
   max-height: 90vh;
   height: auto;
   width: calc(100% - ${({ theme }) => theme.spaces[8]});

@@ -14,34 +14,34 @@ const variantExpectedStyles: Record<
 > = {
   alpha: {
     fontWeight: String(lightTheme.fontWeights.bold),
-    fontSize: lightTheme.fontSizes[6], // 2.8rem
+    fontSize: lightTheme.fontSizes[6], // 1.75rem
     lineHeight: String(lightTheme.lineHeights[0]), // 1.14
   },
   beta: {
     fontWeight: String(lightTheme.fontWeights.bold),
-    fontSize: lightTheme.fontSizes[5], // 2rem
+    fontSize: lightTheme.fontSizes[5], // 1.25rem
     lineHeight: String(lightTheme.lineHeights[1]), // 1.22
   },
   delta: {
     fontWeight: String(lightTheme.fontWeights.semiBold),
-    fontSize: lightTheme.fontSizes[4], // 1.8rem
+    fontSize: lightTheme.fontSizes[4], // 1.125rem
     lineHeight: String(lightTheme.lineHeights[3]), // 1.33
   },
   epsilon: {
-    fontSize: lightTheme.fontSizes[4], // 1.8rem
+    fontSize: lightTheme.fontSizes[4], // 1.125rem
     lineHeight: String(lightTheme.lineHeights[3]), // 1.33
   },
   omega: {
-    fontSize: lightTheme.fontSizes[3], // 1.6rem
+    fontSize: lightTheme.fontSizes[3], // 1rem
     lineHeight: String(lightTheme.lineHeights[6]), // 1.5
   },
   pi: {
-    fontSize: lightTheme.fontSizes[1], // 1.2rem
+    fontSize: lightTheme.fontSizes[1], // 0.75rem
     lineHeight: String(lightTheme.lineHeights[3]), // 1.33
   },
   sigma: {
     fontWeight: String(lightTheme.fontWeights.bold),
-    fontSize: lightTheme.fontSizes[0], // 1.1rem
+    fontSize: lightTheme.fontSizes[0], // 0.6875rem
     lineHeight: String(lightTheme.lineHeights[5]), // 1.45
     textTransform: 'uppercase',
   },

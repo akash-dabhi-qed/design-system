@@ -112,7 +112,7 @@ const TabBar = styled.span`
   bottom: 0;
   left: 0;
   opacity: 0;
-  height: 0.2rem;
+  height: 0.125rem;
 `;
 
 const TriggerTypography = styled<TypographyComponent>(Typography)``;
@@ -130,7 +130,7 @@ const TabsTrigger = styled(Tabs.Trigger)<{ $hasError?: boolean; $variant: Varian
         padding-inline: ${(props) => props.theme.spaces[4]};
 
         & > ${TriggerTypography} {
-          line-height: 1.2rem;
+          line-height: 0.75rem;
         }
 
         &[data-state='active'] {

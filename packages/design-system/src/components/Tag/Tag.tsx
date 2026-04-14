@@ -11,8 +11,8 @@ const ButtonBox = styled<BoxComponent<'button'>>(Box)<{ $iconAction: boolean }>`
   border: none;
 
   & > svg {
-    height: 1.2rem;
-    width: 1.2rem;
+    height: 0.75rem;
+    width: 0.75rem;
   }
 
   & > svg path {
@@ -46,7 +46,7 @@ export const Tag = ({ children, icon, label, disabled = false, onClick, ...props
       paddingRight={1}
       borderColor={disabled ? 'neutral300' : 'primary200'}
       hasRadius
-      height="3.2rem"
+      height="2rem"
       {...props}
     >
       <TagText $disabled={disabled} variant="pi" fontWeight="bold">

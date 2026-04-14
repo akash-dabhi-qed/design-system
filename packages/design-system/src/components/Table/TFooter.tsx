@@ -8,16 +8,16 @@ import { Typography } from '../../primitives/Typography';
 import { Divider } from '../Divider';
 
 const IconBox = styled<BoxComponent>(Box)`
-  height: 2.4rem;
-  width: 2.4rem;
+  height: 1.5rem;
+  width: 1.5rem;
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
 
   svg {
-    height: 1rem;
-    width: 1rem;
+    height: 0.625rem;
+    width: 0.625rem;
   }
 
   svg path {

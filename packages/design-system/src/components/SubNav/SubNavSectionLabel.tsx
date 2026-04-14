@@ -38,7 +38,7 @@ const SubNavSectionLabel = ({
         </Box>
         {collapsable && (
           <CaretDown
-            width="1.2rem"
+            width="0.75rem"
             aria-hidden
             fill="neutral500"
             style={{ transform: ariaExpanded ? 'rotateX(0deg)' : 'rotateX(180deg)' }}

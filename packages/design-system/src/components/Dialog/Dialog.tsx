@@ -60,7 +60,7 @@ const Overlay = styled(AlertDialog.Overlay)`
 `;
 
 const ContentImpl = styled(AlertDialog.Content)`
-  max-width: 42rem;
+  max-width: 26.25rem;
   height: min-content;
   width: calc(100% - ${({ theme }) => theme.spaces[8]});
   overflow: hidden;

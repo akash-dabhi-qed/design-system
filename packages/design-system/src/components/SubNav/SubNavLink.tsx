@@ -47,8 +47,8 @@ const SubNavLink = forwardRef(
 type SubNavLinkComponent<C extends React.ElementType> = (props: SubNavLinkProps<C>) => React.ReactNode;
 
 const CustomBullet = styled.span<{ $active?: boolean }>`
-  width: 0.4rem;
-  height: 0.4rem;
+  width: 0.25rem;
+  height: 0.25rem;
   background-color: ${({ theme, $active }) => ($active ? theme.colors.primary600 : theme.colors.neutral600)};
   border-radius: 50%;
 `;
@@ -85,8 +85,8 @@ const SubNavLinkWrapper = styled<BaseLinkComponent>(BaseLink)`
 
 const IconWrapper = styled.div`
   svg {
-    height: 1.6rem;
-    width: 1.6rem;
+    height: 1rem;
+    width: 1rem;
   }
 `;
 

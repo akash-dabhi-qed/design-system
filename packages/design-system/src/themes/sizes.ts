@@ -13,21 +13,21 @@ export interface Sizes {
 }
 export const sizes: Sizes = {
   accordions: {
-    S: `4.8rem`,
-    M: `8.8rem`,
+    S: `3rem`,
+    M: `5.5rem`,
   },
   button: {
     S: {
-      initial: `4rem`,
-      medium: `3.2rem`,
+      initial: `2.5rem`,
+      medium: `2rem`,
     },
     M: {
-      initial: `4.4rem`,
-      medium: `3.6rem`,
+      initial: `2.75rem`,
+      medium: `2.25rem`,
     },
     L: {
-      initial: `4.8rem`,
-      medium: `4rem`,
+      initial: `3rem`,
+      medium: `2.5rem`,
     },
   },
 };

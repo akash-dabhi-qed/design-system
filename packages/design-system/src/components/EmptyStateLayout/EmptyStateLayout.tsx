@@ -14,7 +14,7 @@ export interface EmptyStateLayoutProps extends Pick<FlexProps, 'hasRadius' | 'sh
 
 const EmptyStateIconWrapper = styled<BoxComponent>(Box)`
   svg {
-    height: 8.8rem;
+    height: 5.5rem;
   }
 `;
 

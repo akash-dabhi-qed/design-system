@@ -22,8 +22,8 @@ const ProgressBar = React.forwardRef<HTMLDivElement, ProgressBarProps>(
 const ProgressRoot = styled(Progress.Root)<{ $size: Size }>`
   position: relative;
   overflow: hidden;
-  width: ${(props) => (props.$size === 'S' ? '7.8rem' : '10.2rem')};
-  height: ${(props) => (props.$size === 'S' ? '0.4rem' : '0.8rem')};
+  width: ${(props) => (props.$size === 'S' ? '4.875rem' : '6.375rem')};
+  height: ${(props) => (props.$size === 'S' ? '0.25rem' : '0.5rem')};
   background-color: ${(props) => props.theme.colors.neutral600};
   border-radius: ${(props) => props.theme.borderRadius};
 

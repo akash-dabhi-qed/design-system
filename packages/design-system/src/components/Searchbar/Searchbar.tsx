@@ -10,14 +10,14 @@ import { Field } from '../Field';
 import { IconButton } from '../IconButton';
 
 const CloseIcon = styled(Cross)`
-  font-size: 0.5rem;
+  font-size: 0.3125rem;
   path {
     fill: ${({ theme }) => theme.colors.neutral500};
   }
 `;
 
 const SearchIcon = styled(Search)`
-  font-size: 1rem;
+  font-size: 0.625rem;
   path {
     fill: ${({ theme }) => theme.colors.neutral500};
   }

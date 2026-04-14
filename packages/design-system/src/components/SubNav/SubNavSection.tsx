@@ -11,7 +11,7 @@ import { SubNavSectionLabel } from './SubNavSectionLabel';
 
 const SubNavSectionWrapper = styled<BoxComponent>(Box)`
   & > svg {
-    height: 0.4rem;
+    height: 0.25rem;
     fill: ${({ theme }) => theme.colors.neutral500};
   }
 `;

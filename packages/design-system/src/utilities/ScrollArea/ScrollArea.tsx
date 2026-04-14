@@ -49,14 +49,14 @@ const Scrollbar = styled(ScrollArea.Scrollbar)`
   touch-action: none;
 
   &[data-orientation='vertical'] {
-    width: 0.4rem;
-    margin: 0.4rem;
+    width: 0.25rem;
+    margin: 0.25rem;
   }
 
   &[data-orientation='horizontal'] {
     flex-direction: column;
-    height: 0.4rem;
-    margin: 0.4rem;
+    height: 0.25rem;
+    margin: 0.25rem;
   }
 `;
 
@@ -64,7 +64,7 @@ const Thumb = styled(ScrollArea.Thumb)`
   position: relative;
   flex: 1;
   background-color: ${(props) => props.theme.colors.neutral150};
-  border-radius: 0.4rem;
+  border-radius: 0.25rem;
 
   /* increase target size for touch devices https://www.w3.org/WAI/WCAG21/Understanding/target-size.html */
   @media (hover: none), (pointer: coarse) {

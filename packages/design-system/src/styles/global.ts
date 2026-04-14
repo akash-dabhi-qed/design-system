@@ -12,11 +12,6 @@ ${css`
     margin: 0;
   }
 
-  html {
-    /* Sets 1rem === 10px */
-    font-size: 62.5%;
-  }
-
   body {
     height: 100%;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans',

@@ -21,7 +21,7 @@ const TrWrapper = styled(RawTr)`
   th {
     padding-top: 0;
     padding-bottom: 0;
-    height: 5.6rem;
+    height: 3.5rem;
   }
 `;
 

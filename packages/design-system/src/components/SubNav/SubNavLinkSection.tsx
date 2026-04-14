@@ -35,8 +35,8 @@ export const SubNavLinkSection = ({ label, children, id }: SubNavLinkSectionProp
         <Flex justifyContent="space-between">
           <SubNavLinkSectionButton onClick={handleClick} aria-expanded={isOpen} aria-controls={listId}>
             <CaretDown
-              width="1.2rem"
-              height="1.2rem"
+              width="0.75rem"
+              height="0.75rem"
               aria-hidden
               fill="neutral700"
               style={{ transform: `rotateX(${isOpen ? '0deg' : '180deg'})` }}

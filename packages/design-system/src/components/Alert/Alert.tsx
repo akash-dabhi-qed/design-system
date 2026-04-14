@@ -107,7 +107,7 @@ export const Alert = ({
       paddingRight={6}
       {...props}
     >
-      <AlertIconWrapper height="2rem" shrink={0} $variant={variant} width="2rem">
+      <AlertIconWrapper height="1.25rem" shrink={0} $variant={variant} width="1.25rem">
         <AlertIcon aria-hidden variant={variant} />
       </AlertIconWrapper>
 
@@ -135,8 +135,8 @@ export const Alert = ({
         tag="button"
         background="transparent"
         borderColor={undefined}
-        height="1.6rem"
-        width="1.6rem"
+        height="1rem"
+        width="1rem"
         marginTop={1}
         onClick={onClose}
         color="neutral700"

@@ -62,7 +62,7 @@ const Badge = ({
       $size={size}
       {...props}
     >
-      <Typography variant="sigma" textColor={active ? 'primary600' : overridedColors.textColor} lineHeight="1rem">
+      <Typography variant="sigma" textColor={active ? 'primary600' : overridedColors.textColor} lineHeight="0.625rem">
         {children}
       </Typography>
     </Base>
@@ -74,13 +74,13 @@ const Base = styled<FlexComponent>(Flex)<{ $size: BadgeSize }>`
   ${({ $size, theme }) => {
     if ($size === 'S') {
       return css`
-        padding-block: 0.3rem;
+        padding-block: 0.1875rem;
         padding-inline ${theme.spaces[1]}
       `;
     }
 
     return css`
-      padding-block: 0.7rem;
+      padding-block: 0.4375rem;
       padding-inline ${theme.spaces[2]}
     `;
   }};

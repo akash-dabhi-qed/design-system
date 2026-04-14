@@ -73,7 +73,7 @@ const TextareaElement = styled<BoxComponent<'textarea'>>(Box)`
   display: block;
   border: none;
   resize: ${({ $resizable }) => ($resizable ? 'vertical' : 'none')};
-  min-height: ${({ minHeight }) => minHeight || '10.5rem'};
+  min-height: ${({ minHeight }) => minHeight || '6.5625rem'};
   font-size: ${({ theme }) => theme.fontSizes[3]};
 
   ${({ theme }) => theme.breakpoints.small} {

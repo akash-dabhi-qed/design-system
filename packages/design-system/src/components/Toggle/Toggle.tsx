@@ -145,7 +145,7 @@ const ToggleWrapper = styled<FlexComponent>(Flex)<{ $hasError?: boolean }>`
 `;
 
 const ToggleOption = styled<FlexComponent>(Flex)`
-  padding-block: 0.6rem;
+  padding-block: 0.375rem;
 `;
 
 const Input = styled.input`

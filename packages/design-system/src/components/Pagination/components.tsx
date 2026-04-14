@@ -64,7 +64,7 @@ const LinkWrapper = styled<BaseLinkComponent>(BaseLink)<{ $active?: boolean }>`
 `;
 
 const ActionLinkWrapper = styled(LinkWrapper)`
-  font-size: 1.1rem;
+  font-size: 0.6875rem;
 
   svg path {
     fill: ${(p) => (p['aria-disabled'] ? p.theme.colors.neutral300 : p.theme.colors.neutral600)};

@@ -265,7 +265,7 @@ describe('handleResponsiveValues', () => {
 
   describe('font sizes', () => {
     it('should handle simple fontSize values', () => {
-      expect(handleResponsiveValues({ fontSize: 2 }, lightTheme)).toMatchInlineSnapshot(`"font-size: 1.4rem;"`);
+      expect(handleResponsiveValues({ fontSize: 2 }, lightTheme)).toMatchInlineSnapshot(`"font-size: 0.875rem;"`);
     });
 
     it('should handle responsive values with different breakpoints', () => {
@@ -282,10 +282,10 @@ describe('handleResponsiveValues', () => {
           lightTheme,
         ),
       ).toMatchInlineSnapshot(`
-        "font-size: 1.4rem;
-        @media(min-width: 520px){ font-size: 1.6rem; }
+        "font-size: 0.875rem;
+        @media(min-width: 520px){ font-size: 1rem; }
         @media(min-width: 768px){ font-size: 14px; }
-        @media(min-width: 1080px){ font-size: 2rem; }"
+        @media(min-width: 1080px){ font-size: 1.25rem; }"
       `);
     });
   });

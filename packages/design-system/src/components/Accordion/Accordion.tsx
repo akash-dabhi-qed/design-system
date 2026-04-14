@@ -73,14 +73,14 @@ const AccordionItem = styled(RadixAccordion.Item)<{ $size: Size; $disabled?: boo
   margin: 1px 0;
 
   &:first-child {
-    border-top-left-radius: 0.3rem;
-    border-top-right-radius: 0.3rem;
+    border-top-left-radius: 0.1875rem;
+    border-top-right-radius: 0.1875rem;
     margin-top: 0;
   }
 
   &:last-child {
-    border-bottom-left-radius: 0.3rem;
-    border-bottom-right-radius: 0.3rem;
+    border-bottom-left-radius: 0.1875rem;
+    border-bottom-right-radius: 0.1875rem;
     margin-bottom: 0;
   }
 
@@ -135,7 +135,7 @@ const Trigger = React.forwardRef<TriggerElement, TriggerProps>(
       <AccordionTrigger $caretPosition={caretPosition} $size={size} ref={forwardedRef} {...restProps}>
         {caretPosition === 'left' ? (
           <TriggerIcon $size={size}>
-            <CaretDown width={size === 'S' ? '1.2rem' : '1.6rem'} height={size === 'S' ? '1.2rem' : '1.6rem'} />
+            <CaretDown width={size === 'S' ? '0.75rem' : '1rem'} height={size === 'S' ? '0.75rem' : '1rem'} />
           </TriggerIcon>
         ) : null}
         <Flex tag="span" gap={2} overflow="hidden">
@@ -159,7 +159,7 @@ const Trigger = React.forwardRef<TriggerElement, TriggerProps>(
         </Flex>
         {caretPosition === 'right' ? (
           <TriggerIcon $size={size}>
-            <CaretDown width={size === 'S' ? '1.2rem' : '1.6rem'} height={size === 'S' ? '1.2rem' : '1.6rem'} />
+            <CaretDown width={size === 'S' ? '0.75rem' : '1rem'} height={size === 'S' ? '0.75rem' : '1rem'} />
           </TriggerIcon>
         ) : null}
       </AccordionTrigger>
@@ -181,9 +181,9 @@ const TriggerIcon = styled<FlexComponent<'span'>>(Flex).attrs((props) => ({
   tag: 'span',
 }))<{ $size: Size }>`
   background-color: ${(props) => props.theme.colors.neutral200};
-  width: ${(props) => (props.$size === 'S' ? '2.4rem' : '3.2rem')};
-  height: ${(props) => (props.$size === 'S' ? '2.4rem' : '3.2rem')};
-  flex: ${(props) => (props.$size === 'S' ? '0 0 2.4rem' : '0 0 3.2rem')};
+  width: ${(props) => (props.$size === 'S' ? '1.5rem' : '2rem')};
+  height: ${(props) => (props.$size === 'S' ? '1.5rem' : '2rem')};
+  flex: ${(props) => (props.$size === 'S' ? '0 0 1.5rem' : '0 0 2rem')};
   border-radius: 50%;
   justify-content: center;
 

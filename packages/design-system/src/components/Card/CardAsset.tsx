@@ -32,7 +32,7 @@ const CardAssetImg = styled.img`
 const CardAssetWrapper = styled.div<{ $size: CardAssetSize }>`
   display: flex;
   justify-content: center;
-  height: ${({ $size }) => ($size === 'S' ? '8.8rem' : '16.4rem')};
+  height: ${({ $size }) => ($size === 'S' ? '5.5rem' : '10.25rem')};
   width: 100%;
   background: repeating-conic-gradient(${({ theme }) => theme.colors.neutral100} 0% 25%, transparent 0% 50%) 50% / 20px
     20px;

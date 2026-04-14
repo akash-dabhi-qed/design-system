@@ -15,7 +15,7 @@ interface StatusProps extends BoxProps {
 
 const getPadding = (size: StatusSize): { paddingX: BoxProps['paddingTop']; paddingY: BoxProps['paddingLeft'] } => {
   if (size === 'XS') {
-    return { paddingX: '0.6rem', paddingY: '0.2rem' };
+    return { paddingX: '0.375rem', paddingY: '0.125rem' };
   }
 
   if (size === 'S') {

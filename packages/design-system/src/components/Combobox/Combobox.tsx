@@ -263,7 +263,7 @@ const Combobox = React.forwardRef<ComboboxInputElement, ComboboxProps>(
         >
           <Flex flex="1" tag="span" gap={3}>
             {startIcon ? (
-              <Flex flex="0 0 1.6rem" tag="span" aria-hidden>
+              <Flex flex="0 0 1rem" tag="span" aria-hidden>
                 {startIcon}
               </Flex>
             ) : null}
@@ -434,7 +434,7 @@ const Content = styled(ComboboxPrimitive.Content)`
   border-radius: ${({ theme }) => theme.borderRadius};
   width: var(--radix-combobox-trigger-width);
   /* This is from the design-system figma file. */
-  max-height: 15rem;
+  max-height: 9.375rem;
   z-index: ${({ theme }) => theme.zIndices.popover};
 
   &:focus-visible {

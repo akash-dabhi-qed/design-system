@@ -6,16 +6,16 @@ import { DefaultTheme, css } from 'styled-components';
 
 /**
  * Shared text styles for input components (Combobox, Select, DatePicker, TimePicker)
- * Mobile: 1.6rem / 2.4rem
- * Above small breakpoint: 1.4rem / 2.2rem
+ * Mobile: 1rem / 1.5rem
+ * Above small breakpoint: 0.875rem / 1.375rem
  */
 export const inputTextStyles = css`
-  font-size: 1.6rem;
-  line-height: 2.4rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
 
   ${({ theme }: { theme: DefaultTheme }) => theme.breakpoints.medium} {
-    font-size: 1.4rem;
-    line-height: 2.2rem;
+    font-size: 0.875rem;
+    line-height: 1.375rem;
   }
 `;
 
